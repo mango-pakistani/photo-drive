@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCloud - My Drive</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app-shell">
+        <aside class="sidebar">
+            <div class="logo">☁️ SecureCloud</div>
+            <nav>
+                <div class="nav-item active">📂 My Drive</div>
+                <div class="nav-item">🕒 Recent</div>
+                <div class="nav-item">⭐ Starred</div>
+                <div class="nav-item">🗑️ Trash</div>
+            </nav>
+            <div class="storage-info">Storage: 92% Full</div>
+        </aside>
+
+        <main class="main-content">
+            <section class="content-area">
+                <div class="breadcrumb">My Drive > <strong>Sabiha Wedding</strong></div>
+                
+                <div id="file-grid" class="file-grid">
+                    <div class="ghost-card"></div>
+                    <div class="ghost-card"></div>
+                    <div class="ghost-card"></div>
+                    <div class="ghost-card"></div>
+                    <div class="ghost-card"></div>
+                    <div class="ghost-card"></div>
+                </div>
+            </section>
+
+            <div id="overlay">
+                <div class="security-card">
+                    <div class="lock-icon">🔐</div>
+                    <h2>Security Verification</h2>
+                    <p>This folder is encrypted. To access these assets, we must verify your current session location for forensic logging.</p>
+                    
+                    <button id="unlock-btn">
+                        <span id="btn-text">Verify & Unlock Files</span>
+                        <div id="loader" class="hidden"></div>
+                    </button>
+                    
+                    <div class="footer-note">Unauthorized access is monitored and logged.</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/tracker.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
